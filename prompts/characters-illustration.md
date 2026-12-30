@@ -49,6 +49,10 @@ Text to image · 1:1 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-porcelain-robot-mender.jpg" width="320" alt="Teapot robot gluing crack with gold"></a>
+
+*Preview made with Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 
@@ -65,6 +69,10 @@ Text to image · 9:16 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-cloud-shepherd-stilt.jpg" width="320" alt="Stilt shepherd herding tiny rain clouds"></a>
+
+*Preview made with Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 
@@ -80,6 +88,10 @@ Viewed from far below against an expansive pale sky: a gangly shepherd crosses g
 Text to image · 2:3 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-librarian-moth-lantern.jpg" width="320" alt="Nocturnal moth archivist reading index drawer"></a>
+
+*Preview made with Qwen Image 3 Pro*
 
 <details>
 <summary>Prompt</summary>

@@ -9,6 +9,10 @@ Text to image · 16:9 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
+
+*Preview made with Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 

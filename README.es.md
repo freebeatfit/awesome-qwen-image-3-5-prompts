@@ -21,7 +21,7 @@ Qwen Image 3.5 es un modelo de imágenes del equipo Qwen de Alibaba. Crea imáge
 <tr>
 <td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a></td>
 <td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a></td>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a></td>
+<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a></td>
 </tr>
 </table>
 
@@ -506,6 +506,10 @@ Texto a imagen · 1:1 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-porcelain-robot-mender.jpg" width="320" alt="Teapot robot gluing crack with gold"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 
@@ -522,6 +526,10 @@ Texto a imagen · 9:16 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cloud-shepherd-stilt.jpg" width="320" alt="Stilt shepherd herding tiny rain clouds"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 
@@ -537,6 +545,10 @@ Viewed from far below against an expansive pale sky: a gangly shepherd crosses g
 Texto a imagen · 2:3 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-librarian-moth-lantern.jpg" width="320" alt="Nocturnal moth archivist reading index drawer"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
 
 <details>
 <summary>Prompt</summary>
@@ -556,6 +568,10 @@ A nocturnal archivist moth stands upright between towering oak card-catalog cabi
 Texto a imagen · 16:9 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
 
 <details>
 <summary>Prompt</summary>
@@ -676,6 +692,10 @@ Texto a imagen · 16:9 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-greenhouse-swimming-pool.jpg" width="320" alt="Lap pool running through Victorian greenhouse"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 
@@ -691,6 +711,10 @@ A long narrow lap pool occupies the entire center aisle of a restored Victorian 
 Texto a imagen · 21:9 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-train-barber-carriage.jpg" width="320" alt="One-chair barbershop inside sleeper train carriage"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
 
 <details>
 <summary>Prompt</summary>
@@ -708,6 +732,10 @@ Texto a imagen · 4:3 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-sunken-listening-room.jpg" width="320" alt="Concrete listening bar with recessed pit"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
+
 <details>
 <summary>Prompt</summary>
 
@@ -723,6 +751,10 @@ Architectural interior brief: quiet sunken vinyl listening bar cast in raw board
 Texto a imagen · 3:2 · Original de Freebeat
 
 **[Abrir el generador de imágenes con IA de Freebeat →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-bathhouse-moon.jpg" width="320" alt="Cedar rooftop bathhouse mirroring half moon"></a>
+
+*Vista previa hecha con Qwen Image 3 Pro*
 
 <details>
 <summary>Prompt</summary>

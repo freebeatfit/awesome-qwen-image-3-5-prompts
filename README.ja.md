@@ -21,7 +21,7 @@ Qwen Image 3.5はAlibabaのQwenチームによる画像モデルです。テキ�
 <tr>
 <td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a></td>
 <td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a></td>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a></td>
+<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a></td>
 </tr>
 </table>
 
@@ -506,6 +506,10 @@ A lanky fox courier constructed entirely from crisp folded kraft parcel paper an
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-porcelain-robot-mender.jpg" width="320" alt="Teapot robot gluing crack with gold"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
+
 <details>
 <summary>プロンプト</summary>
 
@@ -522,6 +526,10 @@ A squat domestic service robot built from chipped blue-and-white porcelain teapo
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cloud-shepherd-stilt.jpg" width="320" alt="Stilt shepherd herding tiny rain clouds"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
+
 <details>
 <summary>プロンプト</summary>
 
@@ -537,6 +545,10 @@ Viewed from far below against an expansive pale sky: a gangly shepherd crosses g
 テキストから画像 · 2:3 · Freebeat オリジナル
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-librarian-moth-lantern.jpg" width="320" alt="Nocturnal moth archivist reading index drawer"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
 
 <details>
 <summary>プロンプト</summary>
@@ -556,6 +568,10 @@ A nocturnal archivist moth stands upright between towering oak card-catalog cabi
 テキストから画像 · 16:9 · Freebeat オリジナル
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
 
 <details>
 <summary>プロンプト</summary>
@@ -676,6 +692,10 @@ Interior photograph of a micro-bookshop built strictly inside the triangular hol
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-greenhouse-swimming-pool.jpg" width="320" alt="Lap pool running through Victorian greenhouse"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
+
 <details>
 <summary>プロンプト</summary>
 
@@ -691,6 +711,10 @@ A long narrow lap pool occupies the entire center aisle of a restored Victorian 
 テキストから画像 · 21:9 · Freebeat オリジナル
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-train-barber-carriage.jpg" width="320" alt="One-chair barbershop inside sleeper train carriage"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
 
 <details>
 <summary>プロンプト</summary>
@@ -708,6 +732,10 @@ Wide interior view of a repurposed vintage sleeper train carriage transformed in
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-sunken-listening-room.jpg" width="320" alt="Concrete listening bar with recessed pit"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
+
 <details>
 <summary>プロンプト</summary>
 
@@ -723,6 +751,10 @@ Architectural interior brief: quiet sunken vinyl listening bar cast in raw board
 テキストから画像 · 3:2 · Freebeat オリジナル
 
 **[FreebeatのAI画像ジェネレーターを開く →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+
+<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-bathhouse-moon.jpg" width="320" alt="Cedar rooftop bathhouse mirroring half moon"></a>
+
+*プレビュー作成モデル Qwen Image 3 Pro*
 
 <details>
 <summary>プロンプト</summary>
