@@ -7,7 +7,7 @@
 
 Edit an image · 4:5 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-dog-catches-balloon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-dog-catches-balloon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ In this uploaded photograph of a golden retriever relaxing on a grassy park picn
 
 Edit an image · 3:4 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-coffee-steam-dragon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-coffee-steam-dragon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ In this uploaded close-up photograph of a ceramic coffee mug on a wooden café t
 
 Edit an image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-umbrella-clear-sky&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-umbrella-clear-sky&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ Using this uploaded street photo of a commuter holding a black umbrella in the r
 
 Edit an image · 4:3 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-empty-chair-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-empty-chair-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ On the empty velvet armchair in the left foreground of this uploaded living room
 
 Edit an image · 3:2 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-puddle-reflects-night&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-puddle-reflects-night&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>

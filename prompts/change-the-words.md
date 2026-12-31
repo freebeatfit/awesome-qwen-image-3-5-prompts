@@ -7,7 +7,7 @@
 
 Edit an image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-bakery-sign-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-bakery-sign-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ In this uploaded exterior photograph of a corner bakery, replace the painted let
 
 Edit an image · 3:4 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-paperback-cover-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-paperback-cover-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ In this uploaded close-up photograph of a worn paperback book resting on a coffe
 
 Edit an image · 4:5 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-chalkboard-menu-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chalkboard-menu-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ In this uploaded photo of a café A-frame chalkboard menu on a brick sidewalk, r
 
 Edit an image · 4:5 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-tshirt-print-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tshirt-print-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ In this uploaded candid portrait of a young man wearing a faded navy cotton T-sh
 
 Edit an image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-street-mural-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-street-mural-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>

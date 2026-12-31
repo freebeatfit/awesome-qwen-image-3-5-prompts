@@ -7,9 +7,9 @@
 
 Text to image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -27,9 +27,9 @@ Straight-on street view through the plate glass of a completely ordinary midnigh
 
 Text to image · 21:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -47,9 +47,9 @@ Ultra-wide dusk panorama across wet slate rooftops: a teenager lunges cautiously
 
 Text to image · 3:2 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-desert-bus-stop-fish.jpg" width="320" alt="Desert bus shelter converted into aquarium"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-desert-bus-stop-fish.jpg" width="320" alt="Desert bus shelter converted into aquarium"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -67,9 +67,9 @@ Dry documentary photo of a sun-bleached rural bus shelter standing alone beside 
 
 Text to image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-tea-field-piano.jpg" width="320" alt="Weathered upright piano on misty terrace"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-tea-field-piano.jpg" width="320" alt="Weathered upright piano on misty terrace"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -87,9 +87,9 @@ Early morning fog drifts silently across terraced green tea hills in Fujian. Wed
 
 Text to image · 9:16 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-escalator-into-meadow.jpg" width="320" alt="Subway escalator ascending into wildflower meadow"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-escalator-into-meadow.jpg" width="320" alt="Subway escalator ascending into wildflower meadow"></a>
 
 *Preview made with Qwen Image 3 Pro*
 

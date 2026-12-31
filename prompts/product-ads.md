@@ -7,9 +7,9 @@
 
 Text to image · 4:5 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -27,9 +27,9 @@ Print ad for fictional silent keyboard Hushkey. Inside a hushed wood-paneled rea
 
 Text to image · 1:1 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-spillproof-mug-cat.jpg" width="320" alt="Falling travel mug keeping coffee sealed"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-spillproof-mug-cat.jpg" width="320" alt="Falling travel mug keeping coffee sealed"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -47,9 +47,9 @@ Frozen split-second studio photograph just after an orange tabby cat's paw shove
 
 Text to image · 3:4 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-pocket-umbrella-envelope.jpg" width="320" alt="Full umbrella sliding from vermilion envelope"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-pocket-umbrella-envelope.jpg" width="320" alt="Full umbrella sliding from vermilion envelope"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -67,9 +67,9 @@ Clean overhead tabletop product shot on warm gray cotton paper. A bright vermili
 
 Text to image · 4:5 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-thermos-snow-melt.jpg" width="320" alt="Slate flask holding dry ring in snow"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-thermos-snow-melt.jpg" width="320" alt="Slate flask holding dry ring in snow"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -87,9 +87,9 @@ Outdoor field-test photograph on a snowy balcony at blue dusk. A matte slate sta
 
 Text to image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-shoe-grip-ice.jpg" width="320" alt="Cyclist leaning hard across harbor ice"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-shoe-grip-ice.jpg" width="320" alt="Cyclist leaning hard across harbor ice"></a>
 
 *Preview made with Qwen Image 3 Pro*
 

@@ -8,20 +8,20 @@ Eine praktische Prompt-Bibliothek für Qwen Image 3.5, das Bildmodell des Qwen-T
 
 **50 Prompts zum Kopieren in 10 Kategorien**
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 Qwen Image 3.5 ist ein Bildmodell des Qwen-Teams von Alibaba. Es erstellt Bilder aus Text und bearbeitet Bilder.
 
 <table>
 <tr>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shadow-spells-late.jpg" width="320" alt="Blind shadows spelling late on plaster"></a></td>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a></td>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a></td>
+<td><a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shadow-spells-late.jpg" width="320" alt="Blind shadows spelling late on plaster"></a></td>
+<td><a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a></td>
+<td><a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a></td>
 </tr>
 <tr>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a></td>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a></td>
-<td><a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a></td>
+<td><a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a></td>
+<td><a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a></td>
+<td><a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a></td>
 </tr>
 </table>
 
@@ -52,9 +52,9 @@ Wähle einen Prompt, kopiere ihn und passe Motiv, Wörter und visuelle Richtung 
 
 Text zu Bild · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shadow-spells-late.jpg" width="320" alt="Blind shadows spelling late on plaster"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shadow-spells-late.jpg" width="320" alt="Blind shadows spelling late on plaster"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -72,9 +72,9 @@ Late-afternoon sunlight cuts through tall Venetian blinds onto a bare plaster wa
 
 Text zu Bild · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-night-ferry-timetable&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-night-ferry-timetable&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-night-ferry-timetable&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-night-ferry-timetable.jpg" width="320" alt="Risograph midnight harbor ferry timetable poster"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-night-ferry-timetable&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-night-ferry-timetable.jpg" width="320" alt="Risograph midnight harbor ferry timetable poster"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -92,9 +92,9 @@ Layout spec for a folded risograph poster advertising a nonexistent midnight har
 
 Text zu Bild · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-unraveling-concert-date.jpg" width="320" alt="Unspooling woolen thread spelling concert date"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-unraveling-concert-date.jpg" width="320" alt="Unspooling woolen thread spelling concert date"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -112,9 +112,9 @@ Print brief: single-color black silkscreen poster on cheap newsprint. In the cen
 
 Text zu Bild · 9:16 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-wet-paint-exhibition&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-wet-paint-exhibition&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-wet-paint-exhibition&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-wet-paint-exhibition.jpg" width="320" alt="Rain-melted alley poster reading dry soon"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-wet-paint-exhibition&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-wet-paint-exhibition.jpg" width="320" alt="Rain-melted alley poster reading dry soon"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -132,9 +132,9 @@ Documentation photo of a wheat-pasted gallery poster hung too low on a damp bric
 
 Text zu Bild · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-subway-noodle-poster&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-subway-noodle-poster&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-subway-noodle-poster&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-subway-noodle-poster.jpg" width="320" alt="竹筷挑面拼出趁热海报"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-subway-noodle-poster&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-subway-noodle-poster.jpg" width="320" alt="竹筷挑面拼出趁热海报"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -155,9 +155,9 @@ Text zu Bild · 2:3 · Freebeat-Original
 
 Text zu Bild · 1:1 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -175,9 +175,9 @@ Overhead square photograph on a scratched slate table. A clear plastic cassette 
 
 Text zu Bild · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rainy-tour-broadsheet.jpg" width="320" alt="Photocopy tour poster for Moth and Radiator"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rainy-tour-broadsheet.jpg" width="320" alt="Photocopy tour poster for Moth and Radiator"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -195,9 +195,9 @@ Tour poster layout for fictional trio Moth & Radiator. Top third: high-contrast 
 
 Text zu Bild · 1:1 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-half-submerged-single.jpg" width="320" alt="Rotary phone submerged in quiet bathtub"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-half-submerged-single.jpg" width="320" alt="Rotary phone submerged in quiet bathtub"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -215,9 +215,9 @@ Square single cover for fictional indie duo Slowwave Radio. Looking straight dow
 
 Text zu Bild · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-lyric-still-laundromat.jpg" width="320" alt="Upside-down umbrella catching laundromat ceiling leak"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-lyric-still-laundromat.jpg" width="320" alt="Upside-down umbrella catching laundromat ceiling leak"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -235,9 +235,9 @@ Widescreen lyric still from a ballad by fictional songwriter Nera Solis. Inside 
 
 Text zu Bild · 1:1 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-vinyl-jacket-peeled.jpg" width="320" alt="Peeling record sleeve revealing cobalt felt"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-vinyl-jacket-peeled.jpg" width="320" alt="Peeling record sleeve revealing cobalt felt"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -258,9 +258,9 @@ Square vinyl jacket built around a trompe-l'oeil gag: the upper right corner of 
 
 Text zu Bild · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -278,9 +278,9 @@ Print ad for fictional silent keyboard Hushkey. Inside a hushed wood-paneled rea
 
 Text zu Bild · 1:1 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-spillproof-mug-cat.jpg" width="320" alt="Falling travel mug keeping coffee sealed"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-spillproof-mug-cat.jpg" width="320" alt="Falling travel mug keeping coffee sealed"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -298,9 +298,9 @@ Frozen split-second studio photograph just after an orange tabby cat's paw shove
 
 Text zu Bild · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-pocket-umbrella-envelope.jpg" width="320" alt="Full umbrella sliding from vermilion envelope"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-pocket-umbrella-envelope.jpg" width="320" alt="Full umbrella sliding from vermilion envelope"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -318,9 +318,9 @@ Clean overhead tabletop product shot on warm gray cotton paper. A bright vermili
 
 Text zu Bild · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-thermos-snow-melt.jpg" width="320" alt="Slate flask holding dry ring in snow"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-thermos-snow-melt.jpg" width="320" alt="Slate flask holding dry ring in snow"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -338,9 +338,9 @@ Outdoor field-test photograph on a snowy balcony at blue dusk. A matte slate sta
 
 Text zu Bild · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shoe-grip-ice.jpg" width="320" alt="Cyclist leaning hard across harbor ice"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shoe-grip-ice.jpg" width="320" alt="Cyclist leaning hard across harbor ice"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -361,9 +361,9 @@ Low ground-level shot across wet black harbor ice where a delivery cyclist leans
 
 Text zu Bild · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -381,9 +381,9 @@ Tight doorway portrait of a seventy-year-old Burmese watchmaker who has just pul
 
 Text zu Bild · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-baker-flour-eyebrows&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-baker-flour-eyebrows&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-baker-flour-eyebrows&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-baker-flour-eyebrows.jpg" width="320" alt="Baker exhaling flour dust at dawn"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-baker-flour-eyebrows&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-baker-flour-eyebrows.jpg" width="320" alt="Baker exhaling flour dust at dawn"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -401,9 +401,9 @@ A stout forty-five-year-old woman rests both forearms heavily on a scratched sta
 
 Text zu Bild · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-cello-luthier-hands&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cello-luthier-hands&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-cello-luthier-hands&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cello-luthier-hands.jpg" width="320" alt="Luthier holding spruce cello back skyward"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cello-luthier-hands&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cello-luthier-hands.jpg" width="320" alt="Luthier holding spruce cello back skyward"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -421,9 +421,9 @@ Environmental portrait of a lean twenty-eight-year-old Black luthier photographe
 
 Text zu Bild · 3:2 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-swimmer-steam-bus&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-swimmer-steam-bus&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-swimmer-steam-bus&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-swimmer-steam-bus.jpg" width="320" alt="Teen swimmer with frozen braids on bus"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-swimmer-steam-bus&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-swimmer-steam-bus.jpg" width="320" alt="Teen swimmer with frozen braids on bus"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -441,9 +441,9 @@ Documentary winter morning shot beside a fogged commuter bus window: a broad-sho
 
 Text zu Bild · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-chess-uncle-umbrella.jpg" width="320" alt="雨后菜市场大爷举伞得意落子"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-chess-uncle-umbrella.jpg" width="320" alt="雨后菜市场大爷举伞得意落子"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -464,9 +464,9 @@ Text zu Bild · 4:5 · Freebeat-Original
 
 Text zu Bild · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -484,9 +484,9 @@ A plump octogenarian octopus acting as a sleepy harbor customs officer sits atop
 
 Text zu Bild · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-origami-fox-courier&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-origami-fox-courier&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-origami-fox-courier&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-origami-fox-courier.jpg" width="320" alt="Folded kraft-paper fox courier on bicycle"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-origami-fox-courier&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-origami-fox-courier.jpg" width="320" alt="Folded kraft-paper fox courier on bicycle"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -504,9 +504,9 @@ A lanky fox courier constructed entirely from crisp folded kraft parcel paper an
 
 Text zu Bild · 1:1 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-porcelain-robot-mender.jpg" width="320" alt="Teapot robot gluing crack with gold"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-porcelain-robot-mender.jpg" width="320" alt="Teapot robot gluing crack with gold"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -524,9 +524,9 @@ A squat domestic service robot built from chipped blue-and-white porcelain teapo
 
 Text zu Bild · 9:16 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cloud-shepherd-stilt.jpg" width="320" alt="Stilt shepherd herding tiny rain clouds"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cloud-shepherd-stilt.jpg" width="320" alt="Stilt shepherd herding tiny rain clouds"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -544,9 +544,9 @@ Viewed from far below against an expansive pale sky: a gangly shepherd crosses g
 
 Text zu Bild · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-librarian-moth-lantern.jpg" width="320" alt="Nocturnal moth archivist reading index drawer"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-librarian-moth-lantern.jpg" width="320" alt="Nocturnal moth archivist reading index drawer"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -567,9 +567,9 @@ A nocturnal archivist moth stands upright between towering oak card-catalog cabi
 
 Text zu Bild · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -587,9 +587,9 @@ Straight-on street view through the plate glass of a completely ordinary midnigh
 
 Text zu Bild · 21:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -607,9 +607,9 @@ Ultra-wide dusk panorama across wet slate rooftops: a teenager lunges cautiously
 
 Text zu Bild · 3:2 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-desert-bus-stop-fish.jpg" width="320" alt="Desert bus shelter converted into aquarium"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-desert-bus-stop-fish.jpg" width="320" alt="Desert bus shelter converted into aquarium"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -627,9 +627,9 @@ Dry documentary photo of a sun-bleached rural bus shelter standing alone beside 
 
 Text zu Bild · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-tea-field-piano.jpg" width="320" alt="Weathered upright piano on misty terrace"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-tea-field-piano.jpg" width="320" alt="Weathered upright piano on misty terrace"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -647,9 +647,9 @@ Early morning fog drifts silently across terraced green tea hills in Fujian. Wed
 
 Text zu Bild · 9:16 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-escalator-into-meadow.jpg" width="320" alt="Subway escalator ascending into wildflower meadow"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-escalator-into-meadow.jpg" width="320" alt="Subway escalator ascending into wildflower meadow"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -670,9 +670,9 @@ Looking straight up a sterile brushed-steel subway escalator at morning rush hou
 
 Text zu Bild · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-stairwell-bookshop&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-stairwell-bookshop&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-stairwell-bookshop&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-stairwell-bookshop.jpg" width="320" alt="Tiny bookshop tucked beneath spiral stairs"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-stairwell-bookshop&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-stairwell-bookshop.jpg" width="320" alt="Tiny bookshop tucked beneath spiral stairs"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -690,9 +690,9 @@ Interior photograph of a micro-bookshop built strictly inside the triangular hol
 
 Text zu Bild · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-greenhouse-swimming-pool.jpg" width="320" alt="Lap pool running through Victorian greenhouse"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-greenhouse-swimming-pool.jpg" width="320" alt="Lap pool running through Victorian greenhouse"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -710,9 +710,9 @@ A long narrow lap pool occupies the entire center aisle of a restored Victorian 
 
 Text zu Bild · 21:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-train-barber-carriage.jpg" width="320" alt="One-chair barbershop inside sleeper train carriage"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-train-barber-carriage.jpg" width="320" alt="One-chair barbershop inside sleeper train carriage"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -730,9 +730,9 @@ Wide interior view of a repurposed vintage sleeper train carriage transformed in
 
 Text zu Bild · 4:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-sunken-listening-room.jpg" width="320" alt="Concrete listening bar with recessed pit"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-sunken-listening-room.jpg" width="320" alt="Concrete listening bar with recessed pit"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -750,9 +750,9 @@ Architectural interior brief: quiet sunken vinyl listening bar cast in raw board
 
 Text zu Bild · 3:2 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-bathhouse-moon.jpg" width="320" alt="Cedar rooftop bathhouse mirroring half moon"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-bathhouse-moon.jpg" width="320" alt="Cedar rooftop bathhouse mirroring half moon"></a>
 
 *Vorschau erstellt mit Qwen Image 3 Pro*
 
@@ -773,7 +773,7 @@ A minimalist cedar soaking bathhouse perched flat on a gravelly urban commercial
 
 Bild bearbeiten · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-dog-catches-balloon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-dog-catches-balloon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -789,7 +789,7 @@ In this uploaded photograph of a golden retriever relaxing on a grassy park picn
 
 Bild bearbeiten · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-coffee-steam-dragon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-coffee-steam-dragon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -805,7 +805,7 @@ In this uploaded close-up photograph of a ceramic coffee mug on a wooden café t
 
 Bild bearbeiten · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-umbrella-clear-sky&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-umbrella-clear-sky&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -821,7 +821,7 @@ Using this uploaded street photo of a commuter holding a black umbrella in the r
 
 Bild bearbeiten · 4:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-empty-chair-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-empty-chair-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -837,7 +837,7 @@ On the empty velvet armchair in the left foreground of this uploaded living room
 
 Bild bearbeiten · 3:2 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-puddle-reflects-night&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-puddle-reflects-night&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -856,7 +856,7 @@ In this uploaded daytime photograph of a rain-soaked city intersection, leave th
 
 Bild bearbeiten · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-bakery-sign-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-bakery-sign-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -872,7 +872,7 @@ In this uploaded exterior photograph of a corner bakery, replace the painted let
 
 Bild bearbeiten · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-paperback-cover-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-paperback-cover-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -888,7 +888,7 @@ In this uploaded close-up photograph of a worn paperback book resting on a coffe
 
 Bild bearbeiten · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-chalkboard-menu-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chalkboard-menu-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -904,7 +904,7 @@ In this uploaded photo of a café A-frame chalkboard menu on a brick sidewalk, r
 
 Bild bearbeiten · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-tshirt-print-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tshirt-print-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -920,7 +920,7 @@ In this uploaded candid portrait of a young man wearing a faded navy cotton T-sh
 
 Bild bearbeiten · 16:9 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-street-mural-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-street-mural-swap&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -939,7 +939,7 @@ In this uploaded wide photograph of a sun-bleached brick alleyway, replace the l
 
 Bild bearbeiten · 3:4 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-linocut-print&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-linocut-print&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -955,7 +955,7 @@ Re-render this uploaded photograph as a two-color hand-pulled linocut block prin
 
 Bild bearbeiten · 1:1 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-embroidered-felt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-embroidered-felt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -971,7 +971,7 @@ Transform this uploaded photograph into a flat-lay tactile piece crafted entirel
 
 Bild bearbeiten · 4:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-cyanotype-blueprint&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-cyanotype-blueprint&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -987,7 +987,7 @@ Convert this uploaded photograph into a wet-processed Prussian blue cyanotype pr
 
 Bild bearbeiten · 2:3 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-stained-glass&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-stained-glass&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1003,7 +1003,7 @@ Rebuild this uploaded photograph as an antique leaded stained-glass window panel
 
 Bild bearbeiten · 4:5 · Freebeat-Original
 
-**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-charcoal-chalk&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Freebeats KI-Bildgenerator öffnen →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-charcoal-chalk&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>

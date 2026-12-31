@@ -9,7 +9,7 @@ from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "prompts.json"
-PAGE_URL = "https://freebeat.ai/ai-image-generator"
+PAGE_URL = "https://freebeat.ai/qwen-image-3-5-ai-image-generator"
 REPO_URL = "https://github.com/freebeatfit/awesome-qwen-image-3-5-prompts"
 SISTER_URL = "https://github.com/freebeatfit/awesome-gpt-image-2-prompts"
 TITLE = "Awesome Qwen Image 3.5 Prompts"

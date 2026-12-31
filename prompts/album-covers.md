@@ -7,9 +7,9 @@
 
 Text to image · 1:1 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -27,9 +27,9 @@ Overhead square photograph on a scratched slate table. A clear plastic cassette 
 
 Text to image · 2:3 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-rainy-tour-broadsheet.jpg" width="320" alt="Photocopy tour poster for Moth and Radiator"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-rainy-tour-broadsheet.jpg" width="320" alt="Photocopy tour poster for Moth and Radiator"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -47,9 +47,9 @@ Tour poster layout for fictional trio Moth & Radiator. Top third: high-contrast 
 
 Text to image · 1:1 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-half-submerged-single.jpg" width="320" alt="Rotary phone submerged in quiet bathtub"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-half-submerged-single.jpg" width="320" alt="Rotary phone submerged in quiet bathtub"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -67,9 +67,9 @@ Square single cover for fictional indie duo Slowwave Radio. Looking straight dow
 
 Text to image · 16:9 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-lyric-still-laundromat.jpg" width="320" alt="Upside-down umbrella catching laundromat ceiling leak"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-lyric-still-laundromat.jpg" width="320" alt="Upside-down umbrella catching laundromat ceiling leak"></a>
 
 *Preview made with Qwen Image 3 Pro*
 
@@ -87,9 +87,9 @@ Widescreen lyric still from a ballad by fictional songwriter Nera Solis. Inside 
 
 Text to image · 1:1 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
-<a href="https://freebeat.ai/ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-vinyl-jacket-peeled.jpg" width="320" alt="Peeling record sleeve revealing cobalt felt"></a>
+<a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-vinyl-jacket-peeled.jpg" width="320" alt="Peeling record sleeve revealing cobalt felt"></a>
 
 *Preview made with Qwen Image 3 Pro*
 

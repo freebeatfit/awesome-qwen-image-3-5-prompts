@@ -7,7 +7,7 @@
 
 Edit an image · 3:4 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-linocut-print&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-linocut-print&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,7 +23,7 @@ Re-render this uploaded photograph as a two-color hand-pulled linocut block prin
 
 Edit an image · 1:1 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-embroidered-felt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-embroidered-felt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -39,7 +39,7 @@ Transform this uploaded photograph into a flat-lay tactile piece crafted entirel
 
 Edit an image · 4:3 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-cyanotype-blueprint&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-cyanotype-blueprint&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ Convert this uploaded photograph into a wet-processed Prussian blue cyanotype pr
 
 Edit an image · 2:3 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-stained-glass&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-stained-glass&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Rebuild this uploaded photograph as an antique leaded stained-glass window panel
 
 Edit an image · 4:5 · Freebeat original
 
-**[Open Freebeat's AI image generator →](https://freebeat.ai/ai-image-generator?prompt_id=fb-restyle-charcoal-chalk&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
+**[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-restyle-charcoal-chalk&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <details>
 <summary>Prompt</summary>
