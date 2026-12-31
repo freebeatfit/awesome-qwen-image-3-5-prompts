@@ -12,7 +12,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-shadow-spells-late.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-night-ferry-timetable",
@@ -27,14 +27,14 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-night-ferry-timetable.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-unraveling-concert-date",
     "title": "Unspooling woolen thread spelling concert date",
     "category": "posters-lettering",
     "mode": "text",
-    "aspect_ratio": "4:5",
+    "aspect_ratio": "3:4",
     "language": "en",
     "prompt": "Print brief: single-color black silkscreen poster on cheap newsprint. In the center, one continuous woolen thread unwinds off a falling wooden button; as it drops through the empty frame, its loose loops spell \"JUNE 14\" in shaky handwritten script spanning most of the width. Top left corner in tiny rigid typewriter caps: \"THE LOOM HOUSE\". Bottom right in small italic serif: \"doors at eight · bring a jacket\". Keep the rest of the sheet bare paper except for one faint thumbprint smudge near the bottom margin.",
     "model": "Qwen Image 3.5",
@@ -42,7 +42,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-unraveling-concert-date.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-wet-paint-exhibition",
@@ -57,7 +57,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-wet-paint-exhibition.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-subway-noodle-poster",
@@ -72,7 +72,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-subway-noodle-poster.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-glass-cassettes-cover",
@@ -87,7 +87,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-glass-cassettes-cover.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-rainy-tour-broadsheet",
@@ -102,7 +102,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-rainy-tour-broadsheet.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-half-submerged-single",
@@ -117,7 +117,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-half-submerged-single.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-lyric-still-laundromat",
@@ -132,7 +132,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-lyric-still-laundromat.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-vinyl-jacket-peeled",
@@ -147,14 +147,14 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-vinyl-jacket-peeled.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-silent-keyboard-library",
     "title": "Man furiously typing in silent library",
     "category": "product-ads",
     "mode": "text",
-    "aspect_ratio": "4:5",
+    "aspect_ratio": "3:4",
     "language": "en",
     "prompt": "Print ad for fictional silent keyboard Hushkey. Inside a hushed wood-paneled reading room, a man leans forward typing furiously on a pale sage-green mechanical keyboard while six elderly readers and a stern librarian sit inches from his elbows completely unbothered—one woman asleep upright with an open dictionary balanced flat on her glasses. Bottom right in crisp charcoal sans: \"Hushkey. Loud thoughts, quiet desk.\"",
     "model": "Qwen Image 3.5",
@@ -162,7 +162,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-silent-keyboard-library.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-spillproof-mug-cat",
@@ -177,7 +177,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-spillproof-mug-cat.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-pocket-umbrella-envelope",
@@ -192,14 +192,14 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-pocket-umbrella-envelope.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-thermos-snow-melt",
     "title": "Slate flask holding dry ring in snow",
     "category": "product-ads",
     "mode": "text",
-    "aspect_ratio": "4:5",
+    "aspect_ratio": "3:4",
     "language": "en",
     "prompt": "Outdoor field-test photograph on a snowy balcony at blue dusk. A matte slate stainless vacuum flask sits upright in ten centimeters of fresh powder; the snow resting directly against its lower steel wall remains completely unmelted and crisp, while pale evening frost clings softly around the cap rim. Clean white sans lettering at the top right corner reads \"暖屿 · 锁温十二小时\".",
     "model": "Qwen Image 3.5",
@@ -207,7 +207,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-thermos-snow-melt.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-shoe-grip-ice",
@@ -222,14 +222,14 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-shoe-grip-ice.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-watchmaker-loupe-tan",
     "title": "Burmese watchmaker with eye loupe ring",
     "category": "portraits",
     "mode": "text",
-    "aspect_ratio": "4:5",
+    "aspect_ratio": "3:4",
     "language": "en",
     "prompt": "Tight doorway portrait of a seventy-year-old Burmese watchmaker who has just pulled off his brass jeweler's loupe, leaving a deep pale circular indentation around his right eye socket against sun-browned skin. He wears a slightly stretched cotton undershirt, fine machine oil darkens one thumbnail, and late afternoon bounce light from the street catches the gray stubble along his wry, tired smile.",
     "model": "Qwen Image 3.5",
@@ -237,7 +237,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-watchmaker-loupe-tan.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-baker-flour-eyebrows",
@@ -252,7 +252,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-baker-flour-eyebrows.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-cello-luthier-hands",
@@ -267,7 +267,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-cello-luthier-hands.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-swimmer-steam-bus",
@@ -282,14 +282,14 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-swimmer-steam-bus.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-chess-uncle-umbrella",
     "title": "雨后菜市场大爷举伞得意落子",
     "category": "portraits",
     "mode": "text",
-    "aspect_ratio": "4:5",
+    "aspect_ratio": "3:4",
     "language": "zh",
     "prompt": "雨后菜市场转角的竖幅纪实肖像：一位微胖的六十多岁大爷坐在蓝色矮塑料凳上，手里捏着一枚磨得发亮的木头“炮”，半边眉毛得意挑起，正准备啪地落子。他头顶斜撑着一把断了一根伞骨的透明塑料伞，右肩湿透发深，脚边放着两袋刚买的青菜和沾满泥点的解放鞋。背景是潮湿昏黄的卷帘门，柔散天光里皮肤毛孔与笑纹清晰自然。",
     "model": "Qwen Image 3.5",
@@ -297,7 +297,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-chess-uncle-umbrella.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-octopus-customs-officer",
@@ -312,14 +312,14 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-octopus-customs-officer.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-origami-fox-courier",
     "title": "Folded kraft-paper fox courier on bicycle",
     "category": "characters-illustration",
     "mode": "text",
-    "aspect_ratio": "4:5",
+    "aspect_ratio": "3:4",
     "language": "en",
     "prompt": "A lanky fox courier constructed entirely from crisp folded kraft parcel paper and matte masking tape, leaning forward mid-pedal on an oversized weathered brass bicycle. Brown shipping twine forms his satchel strap, and a tiny red stamped label glued to his folded ear reads \"FRAGILE\". Real afternoon sunlight rakes across wet cobblestones, casting sharp geometric paper-crease shadows.",
     "model": "Qwen Image 3.5",
@@ -327,7 +327,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-origami-fox-courier.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-porcelain-robot-mender",
@@ -342,7 +342,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-porcelain-robot-mender.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-cloud-shepherd-stilt",
@@ -357,7 +357,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-cloud-shepherd-stilt.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-librarian-moth-lantern",
@@ -372,7 +372,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-librarian-moth-lantern.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-laundromat-whale-wash",
@@ -387,7 +387,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-laundromat-whale-wash.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-rooftop-umbrella-chase",
@@ -402,7 +402,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-rooftop-umbrella-chase.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-desert-bus-stop-fish",
@@ -417,7 +417,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-desert-bus-stop-fish.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-tea-field-piano",
@@ -432,7 +432,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-tea-field-piano.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-escalator-into-meadow",
@@ -447,7 +447,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-escalator-into-meadow.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-stairwell-bookshop",
@@ -462,7 +462,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-stairwell-bookshop.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-greenhouse-swimming-pool",
@@ -477,7 +477,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-greenhouse-swimming-pool.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-train-barber-carriage",
@@ -492,7 +492,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-train-barber-carriage.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-sunken-listening-room",
@@ -507,7 +507,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-sunken-listening-room.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-rooftop-bathhouse-moon",
@@ -522,7 +522,7 @@
     "post_url": "",
     "date_added": "2026-12-30",
     "preview": "previews/fb-rooftop-bathhouse-moon.jpg",
-    "preview_model": "Qwen Image 3 Pro"
+    "preview_model": "Qwen Image 3.5"
   },
   {
     "id": "fb-dog-catches-balloon",

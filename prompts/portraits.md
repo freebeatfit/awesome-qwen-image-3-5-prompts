@@ -5,13 +5,13 @@
 <a id="fb-watchmaker-loupe-tan"></a>
 ### Burmese watchmaker with eye loupe ring
 
-Text to image · 4:5 · Freebeat original
+Text to image · 3:4 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -31,7 +31,7 @@ Text to image · 3:4 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-baker-flour-eyebrows&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-baker-flour-eyebrows.jpg" width="320" alt="Baker exhaling flour dust at dawn"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -51,7 +51,7 @@ Text to image · 2:3 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cello-luthier-hands&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-cello-luthier-hands.jpg" width="320" alt="Luthier holding spruce cello back skyward"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Text to image · 3:2 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-swimmer-steam-bus&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-swimmer-steam-bus.jpg" width="320" alt="Teen swimmer with frozen braids on bus"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -85,13 +85,13 @@ Documentary winter morning shot beside a fogged commuter bus window: a broad-sho
 <a id="fb-chess-uncle-umbrella"></a>
 ### 雨后菜市场大爷举伞得意落子
 
-Text to image · 4:5 · Freebeat original
+Text to image · 3:4 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-chess-uncle-umbrella.jpg" width="320" alt="雨后菜市场大爷举伞得意落子"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>

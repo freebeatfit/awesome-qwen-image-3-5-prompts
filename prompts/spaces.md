@@ -11,7 +11,7 @@ Text to image · 2:3 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-stairwell-bookshop&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-stairwell-bookshop.jpg" width="320" alt="Tiny bookshop tucked beneath spiral stairs"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -31,7 +31,7 @@ Text to image · 16:9 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-greenhouse-swimming-pool.jpg" width="320" alt="Lap pool running through Victorian greenhouse"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -51,7 +51,7 @@ Text to image · 21:9 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-train-barber-carriage.jpg" width="320" alt="One-chair barbershop inside sleeper train carriage"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Text to image · 4:3 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-sunken-listening-room.jpg" width="320" alt="Concrete listening bar with recessed pit"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -91,7 +91,7 @@ Text to image · 3:2 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-rooftop-bathhouse-moon.jpg" width="320" alt="Cedar rooftop bathhouse mirroring half moon"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>

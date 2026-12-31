@@ -11,7 +11,7 @@ Text to image · 1:1 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -31,7 +31,7 @@ Text to image · 2:3 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-rainy-tour-broadsheet.jpg" width="320" alt="Photocopy tour poster for Moth and Radiator"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -51,7 +51,7 @@ Text to image · 1:1 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-half-submerged-single.jpg" width="320" alt="Rotary phone submerged in quiet bathtub"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Text to image · 16:9 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-lyric-still-laundromat.jpg" width="320" alt="Upside-down umbrella catching laundromat ceiling leak"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -91,7 +91,7 @@ Text to image · 1:1 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-vinyl-jacket-peeled.jpg" width="320" alt="Peeling record sleeve revealing cobalt felt"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>

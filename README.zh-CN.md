@@ -25,7 +25,7 @@ Qwen Image 3.5 是 Alibaba Qwen 团队的图像模型。它能根据文字生成
 </tr>
 </table>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 ## 如何使用这个库
 
@@ -56,7 +56,7 @@ Qwen Image 3.5 是 Alibaba Qwen 团队的图像模型。它能根据文字生成
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shadow-spells-late.jpg" width="320" alt="Blind shadows spelling late on plaster"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -76,7 +76,7 @@ Late-afternoon sunlight cuts through tall Venetian blinds onto a bare plaster wa
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-night-ferry-timetable&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-night-ferry-timetable.jpg" width="320" alt="Risograph midnight harbor ferry timetable poster"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -90,13 +90,13 @@ Layout spec for a folded risograph poster advertising a nonexistent midnight har
 <a id="fb-unraveling-concert-date"></a>
 ### Unspooling woolen thread spelling concert date
 
-文生图 · 4:5 · Freebeat 原创
+文生图 · 3:4 · Freebeat 原创
 
 **[打开 Freebeat 的 AI 图片生成器 →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-unraveling-concert-date.jpg" width="320" alt="Unspooling woolen thread spelling concert date"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -116,7 +116,7 @@ Print brief: single-color black silkscreen poster on cheap newsprint. In the cen
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-wet-paint-exhibition&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-wet-paint-exhibition.jpg" width="320" alt="Rain-melted alley poster reading dry soon"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -136,7 +136,7 @@ Documentation photo of a wheat-pasted gallery poster hung too low on a damp bric
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-subway-noodle-poster&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-subway-noodle-poster.jpg" width="320" alt="竹筷挑面拼出趁热海报"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -159,7 +159,7 @@ Documentation photo of a wheat-pasted gallery poster hung too low on a damp bric
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-glass-cassettes-cover&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-glass-cassettes-cover.jpg" width="320" alt="Clear cassette filled with halved figs"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -179,7 +179,7 @@ Overhead square photograph on a scratched slate table. A clear plastic cassette 
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rainy-tour-broadsheet&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rainy-tour-broadsheet.jpg" width="320" alt="Photocopy tour poster for Moth and Radiator"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -199,7 +199,7 @@ Tour poster layout for fictional trio Moth & Radiator. Top third: high-contrast 
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-half-submerged-single&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-half-submerged-single.jpg" width="320" alt="Rotary phone submerged in quiet bathtub"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -219,7 +219,7 @@ Square single cover for fictional indie duo Slowwave Radio. Looking straight dow
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-lyric-still-laundromat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-lyric-still-laundromat.jpg" width="320" alt="Upside-down umbrella catching laundromat ceiling leak"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -239,7 +239,7 @@ Widescreen lyric still from a ballad by fictional songwriter Nera Solis. Inside 
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-vinyl-jacket-peeled&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-vinyl-jacket-peeled.jpg" width="320" alt="Peeling record sleeve revealing cobalt felt"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -256,13 +256,13 @@ Square vinyl jacket built around a trompe-l'oeil gag: the upper right corner of 
 <a id="fb-silent-keyboard-library"></a>
 ### Man furiously typing in silent library
 
-文生图 · 4:5 · Freebeat 原创
+文生图 · 3:4 · Freebeat 原创
 
 **[打开 Freebeat 的 AI 图片生成器 →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-silent-keyboard-library&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-silent-keyboard-library.jpg" width="320" alt="Man furiously typing in silent library"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -282,7 +282,7 @@ Print ad for fictional silent keyboard Hushkey. Inside a hushed wood-paneled rea
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-spillproof-mug-cat&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-spillproof-mug-cat.jpg" width="320" alt="Falling travel mug keeping coffee sealed"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -302,7 +302,7 @@ Frozen split-second studio photograph just after an orange tabby cat's paw shove
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-pocket-umbrella-envelope&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-pocket-umbrella-envelope.jpg" width="320" alt="Full umbrella sliding from vermilion envelope"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -316,13 +316,13 @@ Clean overhead tabletop product shot on warm gray cotton paper. A bright vermili
 <a id="fb-thermos-snow-melt"></a>
 ### Slate flask holding dry ring in snow
 
-文生图 · 4:5 · Freebeat 原创
+文生图 · 3:4 · Freebeat 原创
 
 **[打开 Freebeat 的 AI 图片生成器 →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-thermos-snow-melt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-thermos-snow-melt.jpg" width="320" alt="Slate flask holding dry ring in snow"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -342,7 +342,7 @@ Outdoor field-test photograph on a snowy balcony at blue dusk. A matte slate sta
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shoe-grip-ice&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-shoe-grip-ice.jpg" width="320" alt="Cyclist leaning hard across harbor ice"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -359,13 +359,13 @@ Low ground-level shot across wet black harbor ice where a delivery cyclist leans
 <a id="fb-watchmaker-loupe-tan"></a>
 ### Burmese watchmaker with eye loupe ring
 
-文生图 · 4:5 · Freebeat 原创
+文生图 · 3:4 · Freebeat 原创
 
 **[打开 Freebeat 的 AI 图片生成器 →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-watchmaker-loupe-tan&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-watchmaker-loupe-tan.jpg" width="320" alt="Burmese watchmaker with eye loupe ring"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -385,7 +385,7 @@ Tight doorway portrait of a seventy-year-old Burmese watchmaker who has just pul
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-baker-flour-eyebrows&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-baker-flour-eyebrows.jpg" width="320" alt="Baker exhaling flour dust at dawn"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -405,7 +405,7 @@ A stout forty-five-year-old woman rests both forearms heavily on a scratched sta
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cello-luthier-hands&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cello-luthier-hands.jpg" width="320" alt="Luthier holding spruce cello back skyward"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -425,7 +425,7 @@ Environmental portrait of a lean twenty-eight-year-old Black luthier photographe
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-swimmer-steam-bus&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-swimmer-steam-bus.jpg" width="320" alt="Teen swimmer with frozen braids on bus"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -439,13 +439,13 @@ Documentary winter morning shot beside a fogged commuter bus window: a broad-sho
 <a id="fb-chess-uncle-umbrella"></a>
 ### 雨后菜市场大爷举伞得意落子
 
-文生图 · 4:5 · Freebeat 原创
+文生图 · 3:4 · Freebeat 原创
 
 **[打开 Freebeat 的 AI 图片生成器 →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-chess-uncle-umbrella&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-chess-uncle-umbrella.jpg" width="320" alt="雨后菜市场大爷举伞得意落子"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -468,7 +468,7 @@ Documentary winter morning shot beside a fogged commuter bus window: a broad-sho
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-octopus-customs-officer&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-octopus-customs-officer.jpg" width="320" alt="Spectacled octopus stamping damp harbor passport"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -482,13 +482,13 @@ A plump octogenarian octopus acting as a sleepy harbor customs officer sits atop
 <a id="fb-origami-fox-courier"></a>
 ### Folded kraft-paper fox courier on bicycle
 
-文生图 · 4:5 · Freebeat 原创
+文生图 · 3:4 · Freebeat 原创
 
 **[打开 Freebeat 的 AI 图片生成器 →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-origami-fox-courier&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-origami-fox-courier&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-origami-fox-courier.jpg" width="320" alt="Folded kraft-paper fox courier on bicycle"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -508,7 +508,7 @@ A lanky fox courier constructed entirely from crisp folded kraft parcel paper an
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-porcelain-robot-mender&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-porcelain-robot-mender.jpg" width="320" alt="Teapot robot gluing crack with gold"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -528,7 +528,7 @@ A squat domestic service robot built from chipped blue-and-white porcelain teapo
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-cloud-shepherd-stilt&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-cloud-shepherd-stilt.jpg" width="320" alt="Stilt shepherd herding tiny rain clouds"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -548,7 +548,7 @@ Viewed from far below against an expansive pale sky: a gangly shepherd crosses g
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-librarian-moth-lantern&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-librarian-moth-lantern.jpg" width="320" alt="Nocturnal moth archivist reading index drawer"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -571,7 +571,7 @@ A nocturnal archivist moth stands upright between towering oak card-catalog cabi
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-laundromat-whale-wash&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-laundromat-whale-wash.jpg" width="320" alt="Miniature blue whale swimming inside washer"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -591,7 +591,7 @@ Straight-on street view through the plate glass of a completely ordinary midnigh
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-umbrella-chase&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-umbrella-chase.jpg" width="320" alt="Rooftop scramble just before mug falls"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -611,7 +611,7 @@ Ultra-wide dusk panorama across wet slate rooftops: a teenager lunges cautiously
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-desert-bus-stop-fish&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-desert-bus-stop-fish.jpg" width="320" alt="Desert bus shelter converted into aquarium"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -631,7 +631,7 @@ Dry documentary photo of a sun-bleached rural bus shelter standing alone beside 
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-tea-field-piano&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-tea-field-piano.jpg" width="320" alt="Weathered upright piano on misty terrace"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -651,7 +651,7 @@ Early morning fog drifts silently across terraced green tea hills in Fujian. Wed
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-escalator-into-meadow&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-escalator-into-meadow.jpg" width="320" alt="Subway escalator ascending into wildflower meadow"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -674,7 +674,7 @@ Looking straight up a sterile brushed-steel subway escalator at morning rush hou
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-stairwell-bookshop&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-stairwell-bookshop.jpg" width="320" alt="Tiny bookshop tucked beneath spiral stairs"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -694,7 +694,7 @@ Interior photograph of a micro-bookshop built strictly inside the triangular hol
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-greenhouse-swimming-pool&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-greenhouse-swimming-pool.jpg" width="320" alt="Lap pool running through Victorian greenhouse"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -714,7 +714,7 @@ A long narrow lap pool occupies the entire center aisle of a restored Victorian 
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-train-barber-carriage&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-train-barber-carriage.jpg" width="320" alt="One-chair barbershop inside sleeper train carriage"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -734,7 +734,7 @@ Wide interior view of a repurposed vintage sleeper train carriage transformed in
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-sunken-listening-room&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-sunken-listening-room.jpg" width="320" alt="Concrete listening bar with recessed pit"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>
@@ -754,7 +754,7 @@ Architectural interior brief: quiet sunken vinyl listening bar cast in raw board
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-rooftop-bathhouse-moon&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="previews/fb-rooftop-bathhouse-moon.jpg" width="320" alt="Cedar rooftop bathhouse mirroring half moon"></a>
 
-*预览由以下模型制作 Qwen Image 3 Pro*
+*预览由以下模型制作 Qwen Image 3.5*
 
 <details>
 <summary>提示词</summary>

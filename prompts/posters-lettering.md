@@ -11,7 +11,7 @@ Text to image · 2:3 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-shadow-spells-late&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-shadow-spells-late.jpg" width="320" alt="Blind shadows spelling late on plaster"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -31,7 +31,7 @@ Text to image · 3:4 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-night-ferry-timetable&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-night-ferry-timetable.jpg" width="320" alt="Risograph midnight harbor ferry timetable poster"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -45,13 +45,13 @@ Layout spec for a folded risograph poster advertising a nonexistent midnight har
 <a id="fb-unraveling-concert-date"></a>
 ### Unspooling woolen thread spelling concert date
 
-Text to image · 4:5 · Freebeat original
+Text to image · 3:4 · Freebeat original
 
 **[Open Freebeat's AI image generator →](https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5)**
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-unraveling-concert-date&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-unraveling-concert-date.jpg" width="320" alt="Unspooling woolen thread spelling concert date"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Text to image · 9:16 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-wet-paint-exhibition&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-wet-paint-exhibition.jpg" width="320" alt="Rain-melted alley poster reading dry soon"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
@@ -91,7 +91,7 @@ Text to image · 2:3 · Freebeat original
 
 <a href="https://freebeat.ai/qwen-image-3-5-ai-image-generator?prompt_id=fb-subway-noodle-poster&utm_source=github&utm_medium=awesome&utm_campaign=qwen-image-3-5"><img src="../previews/fb-subway-noodle-poster.jpg" width="320" alt="竹筷挑面拼出趁热海报"></a>
 
-*Preview made with Qwen Image 3 Pro*
+*Preview made with Qwen Image 3.5*
 
 <details>
 <summary>Prompt</summary>
